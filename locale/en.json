@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Komi Store",
+    "description": "Apps, awesome lists, and RSS release feeds in one sidebar page. Adds a Komi Store entry to the Web sidebar, fetches public GitHub and feed data on the Host, and opens original sources in a new tab. Discovery only; it does not install or update software. Turning the plugin off removes the sidebar entry and the page."
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: komi-store
+      name: '@local/komi-store'

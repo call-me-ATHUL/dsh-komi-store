@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <clipPath id="komi-awning-clip">
+      <path d="M4.5 7h27l2 7.5c-.8 3.4-5.2 3.4-6.1 0-.9 3.4-5.3 3.4-6.2 0-.9 3.4-5.3 3.4-6.2 0-.9 3.4-5.3 3.4-6.2 0L4.5 7Z"/>
+    </clipPath>
+  </defs>
+  <rect x="4" y="18" width="28" height="14" rx="3" fill="#3D6EDB"/>
+  <path d="M4.5 7h27l2 7.5c-.8 3.4-5.2 3.4-6.1 0-.9 3.4-5.3 3.4-6.2 0-.9 3.4-5.3 3.4-6.2 0-.9 3.4-5.3 3.4-6.2 0L4.5 7Z" fill="#7EA5F5"/>
+  <g clip-path="url(#komi-awning-clip)">
+    <rect x="11.5" y="6" width="4.5" height="14" fill="#5A86E8"/>
+    <rect x="20.5" y="6" width="4.5" height="14" fill="#5A86E8"/>
+  </g>
+  <rect x="15.5" y="22" width="5" height="10" rx="1.4" fill="#DCE8FF"/>
+  <rect x="24" y="21.5" width="4.5" height="4.5" rx="1.2" fill="#BCD3FF"/>
+</svg>
