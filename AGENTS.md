@@ -13,3 +13,6 @@ Adds a **Komi Store** entry to the Web sidebar. The entry opens a global page wi
 
 ## Subdirectories (1 indexed in tree)
 - `locale/` — Directory with 2 files → [map](<locale/AGENTS.md>)
+
+## Not indexed (generated/dependency/private)
+- `.git/`
